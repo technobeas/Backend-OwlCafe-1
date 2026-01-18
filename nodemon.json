@@ -1,0 +1,4 @@
+{
+  "watch": ["server", "routes", "models"],
+  "ignore": ["client", "frontend", "build", "dist", "node_modules"]
+}
